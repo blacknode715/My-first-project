@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "rules": [
+    "Confirm the title promise in the first sentence.",
+    "One central promise per hook.",
+    "Specific evidence beats vague adjectives.",
+    "Never invent statistics, dates, names or results.",
+    "Do not begin with a channel introduction or subscription request."
+  ],
+  "hooks": [
+    {"id":"statistic","name":"The Statistic","shape":"A verified number followed by its consequence.","fails_when":"The figure is not sourced."},
+    {"id":"mistake","name":"The Mistake","shape":"Name a common, demonstrable error.","fails_when":"The audience cannot recognise or verify it."},
+    {"id":"contrarian","name":"Contrarian Flip","shape":"State the accepted explanation, then introduce evidence that complicates it.","fails_when":"The contradiction is manufactured."},
+    {"id":"reveal","name":"The Reveal","shape":"Promise a specific document, object or fact and show it early.","fails_when":"The reveal is delayed or never delivered."},
+    {"id":"question","name":"The Question","shape":"Ask the precise question the viewer wants answered.","fails_when":"The question is generic or already answered."},
+    {"id":"before-after","name":"Before and After","shape":"Contrast two documented states.","fails_when":"No clear visual comparison exists."},
+    {"id":"teardown","name":"The Teardown","shape":"Break down a real case, record or mechanism.","fails_when":"The evidence sample is too thin."},
+    {"id":"warning","name":"The Warning","shape":"Show a real consequence the viewer should understand.","fails_when":"The danger is exaggerated."},
+    {"id":"list","name":"The List","shape":"Promise a precise, verifiable count of distinct items.","fails_when":"The count is padded or inaccurate."},
+    {"id":"receipt","name":"The Receipt","shape":"Show primary evidence first, then explain it.","fails_when":"The artifact is not authentic or available."},
+    {"id":"insider","name":"The Hidden Detail","shape":"Expose a documented detail overlooked in the common account.","fails_when":"It implies access or secrecy without proof."},
+    {"id":"comparison","name":"The Comparison","shape":"Compare two explanations or outcomes and resolve the difference.","fails_when":"The comparison is not like-for-like."}
+  ]
+}
